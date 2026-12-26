@@ -1,0 +1,28 @@
+VCD info: dumpfile waves.vcd opened for output.
+--- practice-data.csv
+T01: reset=0 enable=0 a=0 b=0 expected=0 observed=0 PASS
+T02: reset=0 enable=0 a=0 b=1 expected=0 observed=0 PASS
+T03: reset=0 enable=0 a=1 b=0 expected=0 observed=0 PASS
+T04: reset=0 enable=0 a=1 b=1 expected=0 observed=0 PASS
+T05: reset=0 enable=1 a=0 b=0 expected=0 observed=0 PASS
+T06: reset=0 enable=1 a=0 b=1 expected=0 observed=0 PASS
+T07: reset=0 enable=1 a=1 b=0 expected=0 observed=0 PASS
+T08: reset=0 enable=1 a=1 b=1 expected=1 observed=1 PASS
+T09: reset=1 enable=0 a=0 b=0 expected=0 observed=0 PASS
+T10: reset=1 enable=0 a=0 b=1 expected=0 observed=0 PASS
+T11: reset=1 enable=0 a=1 b=0 expected=0 observed=0 PASS
+T12: reset=1 enable=0 a=1 b=1 expected=0 observed=0 PASS
+T13: reset=1 enable=1 a=0 b=0 expected=0 observed=0 PASS
+T14: reset=1 enable=1 a=0 b=1 expected=0 observed=0 PASS
+T15: reset=1 enable=1 a=1 b=0 expected=0 observed=0 PASS
+T16: reset=1 enable=1 a=1 b=1 expected=0 observed=0 PASS
+--- synthetic-missing.csv
+X01: REJECTED, missing or unreadable value
+--- synthetic-invalid.csv
+X02: REJECTED, value is not 0 or 1
+--- synchronous reset check
+R1 set output: reset=0 enable=1 a=1 b=1 expected=1 observed=1 PASS
+R2 reset before edge: reset=1 enable=1 a=1 b=1 expected=1 observed=1 PASS
+R3 reset after edge: reset=1 enable=1 a=1 b=1 expected=0 observed=0 PASS
+Applied=16 Rejected=2 Errors=0
+tb/tb_controller.v:74: $finish called at 186 (1ns)
