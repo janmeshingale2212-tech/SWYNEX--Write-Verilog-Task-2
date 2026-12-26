@@ -9,7 +9,7 @@ This is my second VLSI internship task, a small controller written in Verilog. T
 - `results/` has the logs, netlist, validation table and [waveform](results/task%202%20Output%20Waveform.png)
 
 ## Tools
-I used Notepad++ and EDA Playground (Icarus Verilog 12.0). I had AI help with the code, testbench and this README. The Yosys 0.33 synthesis check was also run with AI help.
+I used Notepad++ and EDA Playground (Icarus Verilog 12.0). I had AI help to debug the code, testbench and this README. The Yosys 0.33 synthesis check was run with AI help.
 
 ## What changed from Task 1
 The logic is the same. The testbench now skips bad rows by itself, so the Python check isn't needed. It also tests the reset, and there is now a synthesis check.
