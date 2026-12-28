@@ -10,7 +10,8 @@ This is my second VLSI internship task, a small controller written in Verilog. T
 
 ## Tools
 I used Notepad++ and EDA Playground (Icarus Verilog 12.0). I had AI help to debug the code, testbench and this README.
-I ran the synthesis check myself with Yosys 0.72+19: 0 problems, 3 cells (two AND gates and one flip-flop).Screenshots: [Yosys check](results/yosys%20check.png) and [EDA Playground log](results/SWYNEX%20Task%202%20Output%20.png). 
+I ran the synthesis check myself with Yosys 0.72+19: 0 problems, 3 cells (two AND gates and one flip-flop).
+Screenshots: [Yosys check](results/yosys%20check.png) and [EDA Playground log](results/SWYNEX%20Task%202%20Output%20.png). 
 The saved logs and netlist in `results/` were generated with Yosys 0.33.
 
 ## What changed from Task 1
